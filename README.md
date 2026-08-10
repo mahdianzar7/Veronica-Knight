@@ -30,8 +30,12 @@ Veronica introduces a **dedicated customization menu** that puts everything in o
 
 
 📋 **Requirements**
+
 • Xiaomi phone running **HyperOS 3**
+
 • **Android 15 or Android 16**
+
 • **Signature verification must be disabled**
+
 
 > **Veronica — Your Phone. Your Style.**
