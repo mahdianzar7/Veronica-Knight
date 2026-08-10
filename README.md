@@ -6,6 +6,7 @@ A powerful, refined **SystemUI plugin for Xiaomi HyperOS**, built from the origi
 Veronica introduces a **dedicated customization menu** that puts everything in one place, giving you the freedom to personalize your **Control Center** exactly the way you want — from visual elements and behavior to advanced system-level tweaks.
 
 ✨ **Features**
+
 • Extensive Control Center customization
 • Custom all-in-one customization menu
 • Added features and system enhancements
