@@ -8,12 +8,19 @@ Veronica introduces a **dedicated customization menu** that puts everything in o
 ✨ **Features**
 
 • Extensive Control Center customization
+
 • Custom all-in-one customization menu
+
 • Added features and system enhancements
+
 • Refined animations & visual experience
+
 • Performance-focused modifications
+
 • Deep personalization without replacing the entire SystemUI
+
 • Regular improvements and new customization options
+
 • **No LSPosed or Xposed modules required**
 
 
